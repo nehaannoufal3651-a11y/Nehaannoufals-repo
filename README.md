@@ -1,4 +1,4 @@
-# 🚀 Space Invaders (Python)
+# Space Invaders (Python)
 
 A 2D arcade shooter game built in **Python** using the **Pygame** library.
 
