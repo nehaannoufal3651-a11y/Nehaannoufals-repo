@@ -1,11 +1,11 @@
-# 🚀 Space Invaders (Python & Pygame)
+# 🚀 Space Invaders (Python)
 
 A 2D arcade shooter game built in **Python** using the **Pygame** library.
 
 ---
 
 ## Gameplay
-![Gameplay Screenshot](<img width="1205" height="800" alt="Screenshot 2026-08-21 135219" src="https://github.com/user-attachments/assets/2664105a-ec44-4706-868b-aba88c6876bb" />)
+<img width="600" height="400" alt="Screenshot 2026-08-21 135219" src="https://github.com/user-attachments/assets/2664105a-ec44-4706-868b-aba88c6876bb" />
 
 ---
 
@@ -17,7 +17,9 @@ A 2D arcade shooter game built in **Python** using the **Pygame** library.
    * **Left / Right Arrow Keys:** Move your spaceship.
    * **Spacebar:** Fire lasers at the invading ufos!
 
+After the ufo reaches your charachter a large text saying "GAME OVER" will appear on your screen.
+
 ---
 
 ## 🛠️ My Development Workflow
-This project was built using a **modular, reference-based coding approach**. Instead of writing everything from raw memory, I utilized my personal library of past coding structures to implement the underlying physics, coordinate grids, and collision loops—allowing me to focus entirely on the core game logic and structural problem-solving.
+This project was built using a **reference-based coding approach**. Instead of writing everything from raw memory, I use my personal library of past coding projects to focus entirely on the core game logic and structural problem-solving.
